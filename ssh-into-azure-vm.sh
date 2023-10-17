@@ -1,0 +1,1 @@
+ssh -i ~/.ssh/azure-first-vm-key.pem azureuser@20.86.146.39

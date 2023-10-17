@@ -1,0 +1,1 @@
+rm /Users/kristianmeier/.ssh/known_hosts
